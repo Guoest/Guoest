@@ -16,8 +16,8 @@ I'm always open to building, contributing, collaborating, and chatting. Feel fre
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
 - [AI Utopia?](https://blog.beyondintelligence.dev/life/2026/12/11/ai-utopia.html)
-- [The Path I Didn’t Plan](https://blog.beyondintelligence.dev/life/2025/11/01/the-path-i-didnt-plan.html)
-- [Why Now Is the Best Time to Start a Company](https://blog.beyondintelligence.dev/tech/2025/09/19/why-now-is-the-best-time-to-start-a-company.html)
-- [为什么现在是创业的最佳时机](https://blog.beyondintelligence.dev/zh/tech/2025/09/19/why-now-is-the-best-time-to-start-a-company.html)
-- [I Built a Buy Me a Coffee Clone in 6 Hours Using AI &lpar;And You Can Too&rpar;](https://blog.beyondintelligence.dev/tech/2025/07/17/coffee-blog-post.html)
+- [When Code Becomes Cheap, What Becomes Valuable?](https://blog.beyondintelligence.dev/tech/2026/11/15/when-code-becomes-cheap.html)
+- [当写代码变得便宜，什么会变得更有价值？](https://blog.beyondintelligence.dev/zh/tech/2026/11/15/when-code-becomes-cheap.html)
+- [Why AI Engineers Need to Think Like SREs](https://blog.beyondintelligence.dev/tech/2026/08/15/why-ai-engineers-need-to-think-like-sres.html)
+- [为什么 AI 工程师需要像 SRE 一样思考](https://blog.beyondintelligence.dev/zh/tech/2026/08/15/why-ai-engineers-need-to-think-like-sres.html)
 <!-- BLOG-POST-LIST:END -->
