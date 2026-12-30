@@ -2,7 +2,7 @@
 
 I'm an AI engineer and founder of [Beyond Intelligence AI](https://www.beyondintelligence.dev/).
 
-I started my career in cloud infrastructure and site reliability engineering before moving into machine learning. Over the past decade, I've worked across technology, finance and business, bringing the lessons from each field into the next.
+Previously, I was a Senior Machine Learning Engineer at [REA Group](https://www.realestate.com.au/), the company behind Australia's leading property website, where I led the development of AI products for a platform with an average of 12.5 million Australian visitors per month. Before that, I worked in cloud infrastructure and site reliability engineering across technology, finance and business.
 
 Today I'm interested in:
 
